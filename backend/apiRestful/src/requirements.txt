@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+#permite conectar a python con postgres
+psycopg[binary]
+
+python-dotenv
