@@ -1,0 +1,38 @@
+<div class="card shadow-sm border-0 rounded-4 overflow-hidden" style="width: 20rem;">
+    <div class="card-header bg-primary text-white text-center p-4">
+        <h4 class="mt-2 mb-1">{{userInput().name}}</h4>
+    </div>
+
+    <div class="card-body p-4">
+
+        <div class="mb-3">
+            <i class="bi bi-envelope text-primary me-2"></i>
+            <strong>Correo electrónico</strong>
+            <p class="text-muted">{{userInput().email}}</p>
+        </div>
+
+        <hr>
+
+        <div>
+            <i class="bi bi-geo-alt text-primary me-2"></i>
+            <strong>Surname</strong>
+            <p class="text-muted">{{userInput().surname}}</p>
+
+        </div>
+
+        <div>
+            <i class="bi bi-geo-alt text-primary me-2"></i>
+            <strong>Dirección</strong>
+            <p class="text-muted">{{userInput().address}}</p>
+        </div>
+
+    </div>
+
+    <div class="card-footer bg-light">
+        <button class="btn btn-outline-danger w-100"
+        (click)="emitUserId()">
+            Eliminar usuario
+        </button>
+    </div>
+
+</div>

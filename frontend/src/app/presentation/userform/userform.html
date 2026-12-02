@@ -1,0 +1,35 @@
+<div class="card shadow">
+    <div class="card-header">
+      <h2 class="text-center">Registro de usuarios</h2>
+    </div>
+
+    <div class="card-body">
+
+        <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input class="form-control" name="name" [(ngModel)]="user().name">
+            @if(error()){
+              <p class="text-danger">{{message()}}</p>
+            }
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input class="form-control" name="email" type="email" [(ngModel)]="user().email">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Surname</label>
+            <input class="form-control" name="surname" [(ngModel)]="user().surname">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Address</label>
+            <input class="form-control" name="address" [(ngModel)]="user().address">
+        </div>
+        <div class="mb-3">
+            <button class="btn btn-primary" (click)="emitUser()">
+                Registrar
+            </button>
+        </div>
+
+    </div>
+
+</div>

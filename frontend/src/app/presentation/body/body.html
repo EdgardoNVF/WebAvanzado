@@ -1,0 +1,53 @@
+<div class="container py-4">
+    <div class="row g-4">
+
+        <div class="col-12 col-lg-4">
+            <div>
+                @if(insert()){
+                <p>{{message()}}</p>
+                }
+            </div>
+
+            <div>
+                @if (error()) {
+                <p>{{message()}}</p>
+                }
+            </div>
+
+
+
+            <app-userform (userNew)="insertUser($event)">
+            </app-userform>
+
+
+        </div>
+
+        <div class="col-12 col-lg-8">
+            <h2 class="text-center">Usuarios registrados</h2>
+
+            <div class="container mt-3 overflow-auto" 
+            style="max-height: 75vh;">
+               
+               <div class="row g-4">
+                     
+                    @for (t of users(); track $index) {
+                        <div class="col-12 col-md-6">
+                            <app-usercard 
+                            [userInput]="t"
+                            (idUser)="deleteUser($event)"
+                            >
+                            </app-usercard>
+
+                        </div>
+
+                    }
+
+               </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
